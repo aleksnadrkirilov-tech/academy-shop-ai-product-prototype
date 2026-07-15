@@ -1,0 +1,18 @@
+{
+  "name": "academy-shop-ai-product-prototype",
+  "version": "6.0.0",
+  "private": true,
+  "type": "module",
+  "description": "166-screen Academy Shop Product Manager portfolio prototype with complete click coverage, full line taxonomy, UI Kit, User Journey, Product Roadmap and an offline Figma builder plugin.",
+  "scripts": {
+    "build": "node src/build.mjs",
+    "test": "node scripts/validate.mjs && node scripts/test-plugin-runtime.mjs && node scripts/test-working-site.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "devDependencies": {
+    "@figma/plugin-typings": "^1.130.0",
+    "jsdom": "^26.1.0"
+  }
+}
